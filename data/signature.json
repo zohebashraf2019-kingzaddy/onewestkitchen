@@ -1,0 +1,37 @@
+[
+  {
+    "menuId": "beef-saltado",
+    "tagline": "The Peruvian classic",
+    "copy": "Our signature. Marinated sirloin seared hot with fresh tomatoes, red onions and cilantro, tossed with French fries and served with steamed rice."
+  },
+  {
+    "menuId": "bacon-cheeseburger",
+    "tagline": "Big bites, real flavor",
+    "copy": "A housemade 6 oz patty, applewood bacon and melty American cheese with lettuce, tomato, onion, pickles and our signature sauce."
+  },
+  {
+    "menuId": "philly-cheesesteak",
+    "tagline": "Stacked high",
+    "copy": "Thinly sliced grilled steak, pepper jack, sautéed onions and bell peppers piled into a hoagie roll."
+  },
+  {
+    "menuId": "wallys-sando",
+    "tagline": "A local favorite",
+    "copy": "A house favorite built on a focaccia roll and served with golden fries."
+  },
+  {
+    "menuId": "shrimp-alfredo",
+    "tagline": "Comfort in every bite",
+    "copy": "Creamy alfredo and tender shrimp — the kind of comfort food you come back for."
+  },
+  {
+    "menuId": "smashed-fries",
+    "tagline": "Not your average fries",
+    "copy": "Our famous smash fries, loaded with chopped beef patty, applewood smoked bacon and sautéed onions."
+  },
+  {
+    "menuId": "umami-bowl",
+    "tagline": "Bowl of the day, every day",
+    "copy": "Beef or chicken in teriyaki sauce with peppers, onion and broccoli over steamed rice, finished with green onion and sesame."
+  }
+]

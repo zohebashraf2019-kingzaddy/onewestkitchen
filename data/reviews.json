@@ -1,0 +1,4 @@
+{
+  "_comment": "Only add real, verified reviews with permission. Copy text exactly. If GOOGLE_PLACES_API_KEY + GOOGLE_PLACE_ID are set, live Google reviews are used instead.",
+  "reviews": []
+}

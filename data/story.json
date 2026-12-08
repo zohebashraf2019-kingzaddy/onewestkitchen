@@ -1,0 +1,15 @@
+{
+  "_comment": "Draft story for Walter to review and edit. Keep only facts the owner confirms.",
+  "headline": ["The heart", "behind the heat."],
+  "intro": "Established in 2026, One West Kitchen brings together familiar comfort food and Peruvian-inspired flavors in the heart of downtown Reno. Led by local chef Walter Caceres, the kitchen celebrates bold flavors, quality food and lasting experiences for the 775 community.",
+  "paragraphs": [
+    "Walter opened One West Kitchen in October 2026 as a walk-up spot on the edge of the Riverwalk District — a place where a Peruvian-style beef saltado sits on the same menu as a smash burger, a Philly cheesesteak and a basket of loaded fries.",
+    "It's built for the way downtown eats: order at the window, grab one of the few seats inside, or take it to go. There's a special of the week on the chalkboard, and Walter shares it first on Instagram.",
+    "Most of all, One West Kitchen is about community. To everyone in the 775 who has stopped by, ordered online and spread the word — thank you. Things are only going to get better from here."
+  ],
+  "values": [
+    { "title": "Quality food", "text": "Housemade patties, marinated steak and plates cooked to order on the flat-top and in the pan." },
+    { "title": "Two kitchens, one menu", "text": "American comfort classics next to Peruvian-inspired specialties like beef saltado." },
+    { "title": "Proudly serving the 775", "text": "Locally owned and operated in downtown Reno, made for our neighbors." }
+  ]
+}

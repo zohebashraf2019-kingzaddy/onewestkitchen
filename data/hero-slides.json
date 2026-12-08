@@ -1,0 +1,80 @@
+[
+  {
+    "id": "saltado",
+    "kicker": "01 — Peruvian-inspired",
+    "word": "SALTADO",
+    "dish": "Beef Saltado",
+    "headline": ["BOLD FLAVORS.", "RENO ROOTS."],
+    "description": "Peruvian-inspired marinated beef, sautéed vegetables, golden fries and steamed rice, brought together with bold savory flavors.",
+    "colors": ["#C64D1D", "#741F1F", "#2a0b09"],
+    "accent": "#F5C451",
+    "visual": { "type": "cutout", "src": "/hero/saltado.webp", "width": 1100, "height": 494, "alt": "Beef saltado with sliced beef, red onions, tomatoes, fries and white rice" },
+    "ingredients": ["onion", "tomato", "cilantro", "fry", "cilantro", "onion", "fry"],
+    "steam": true
+  },
+  {
+    "id": "burger",
+    "kicker": "02 — Smash-style classics",
+    "word": "BURGERS",
+    "dish": "Bacon Cheeseburger",
+    "headline": ["BIG BITES.", "REAL FLAVOR."],
+    "description": "A juicy beef patty, crispy bacon, melted American cheese, fresh vegetables and signature sauce.",
+    "colors": ["#F5C451", "#E99526", "#7a3a0c"],
+    "accent": "#741F1F",
+    "visual": {
+      "type": "burger",
+      "layers": [
+        "/hero/burger-top-bun.webp",
+        "/hero/burger-onions.webp",
+        "/hero/burger-bacon.webp",
+        "/hero/burger-patty.webp",
+        "/hero/burger-base.webp"
+      ],
+      "width": 640,
+      "height": 937,
+      "alt": "Bacon cheeseburger layers floating apart: sesame bun, red onion, bacon, beef patty, lettuce and bottom bun"
+    },
+    "ingredients": ["sesame", "pickle", "fry", "sesame", "tomato", "sesame", "fry"],
+    "steam": false
+  },
+  {
+    "id": "philly",
+    "kicker": "03 — Off the flat-top",
+    "word": "PHILLY",
+    "dish": "Philly Cheesesteak",
+    "headline": ["STACKED", "WITH FLAVOR."],
+    "description": "Grilled steak, melted cheese, sautéed onions and bell peppers served on a hoagie roll.",
+    "colors": ["#3a2410", "#141414", "#0a0a0a"],
+    "accent": "#E99526",
+    "visual": { "type": "cutout", "src": "/hero/philly.webp", "width": 1100, "height": 591, "alt": "Philly cheesesteak on a toasted hoagie roll with melted cheese and peppers" },
+    "ingredients": ["pepper", "onion", "pepper", "cilantro", "pepper", "onion"],
+    "steam": true
+  },
+  {
+    "id": "alfredo",
+    "kicker": "04 — Creamy & comforting",
+    "word": "ALFREDO",
+    "dish": "Shrimp Alfredo",
+    "headline": ["COMFORT IN", "EVERY BITE."],
+    "description": "Creamy pasta, tender shrimp, parmesan, parsley and a crack of black pepper.",
+    "colors": ["#FFF4C2", "#a7a36a", "#4c5a2a"],
+    "accent": "#741F1F",
+    "dark": false,
+    "visual": { "type": "plate", "src": "/hero/alfredo-plate.webp", "width": 900, "height": 900, "alt": "Shrimp alfredo pasta on a dark plate, seen from above" },
+    "ingredients": ["parsley", "pepper-corn", "parsley", "parmesan", "parsley", "pepper-corn", "parmesan"],
+    "steam": true
+  },
+  {
+    "id": "fries",
+    "kicker": "05 — The famous one",
+    "word": "LOADED",
+    "dish": "Smashed Fries",
+    "headline": ["NOT YOUR", "AVERAGE FRIES."],
+    "description": "Golden loaded fries with signature sauce and toppings, served in a red-and-white checkered basket.",
+    "colors": ["#741F1F", "#3b1111", "#141414"],
+    "accent": "#F5C451",
+    "visual": { "type": "masked", "src": "/hero/hero-fries-full.webp", "width": 1600, "height": 1600, "alt": "Loaded fries with melted cheese and bacon in a checkered paper basket" },
+    "ingredients": ["fry", "pepper", "fry", "fry", "cilantro", "fry"],
+    "steam": false
+  }
+]

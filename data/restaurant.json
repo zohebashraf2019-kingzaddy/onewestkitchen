@@ -1,0 +1,66 @@
+{
+  "name": "One West Kitchen",
+  "legalName": "One West Kitchen",
+  "established": "2026",
+  "openedLabel": "October 2026",
+  "owner": "Walter Caceres",
+  "ownerTitle": "Chef & Owner",
+  "slogan": "Quality Food. Lasting Experiences.",
+  "secondarySlogan": "Proudly Serving the 775.",
+  "cuisine": ["American comfort food", "Peruvian-inspired specialties"],
+  "service": ["Walk-up", "Takeout", "Online ordering"],
+  "priceRange": "$10–20",
+  "address": {
+    "street": "501 W First St",
+    "city": "Reno",
+    "region": "NV",
+    "postalCode": "89503",
+    "country": "US",
+    "area": "Downtown Reno · Riverwalk District",
+    "entranceNote": "Our walk-up storefront faces Ralston Street, between 1st and 2nd Streets."
+  },
+  "geo": { "lat": 39.52449, "lng": -119.81957 },
+  "phone": "(775) 722-8849",
+  "phoneE164": "+17757228849",
+  "phoneVerified": true,
+  "email": "onewestkitchen@gmail.com",
+  "timezone": "America/Los_Angeles",
+  "hours": [
+    { "day": "Monday", "open": "11:00", "close": "20:00" },
+    { "day": "Tuesday", "open": "11:00", "close": "20:00" },
+    { "day": "Wednesday", "open": "11:00", "close": "20:00" },
+    { "day": "Thursday", "open": "11:00", "close": "20:00" },
+    { "day": "Friday", "open": "11:00", "close": "20:00" },
+    { "day": "Saturday", "open": "11:00", "close": "20:00" },
+    { "day": "Sunday", "open": null, "close": null }
+  ],
+  "holidays": [
+    { "date": "2026-12-25", "label": "Christmas Day", "open": null, "close": null, "confirmed": false }
+  ],
+  "links": {
+    "order": "https://www.doordash.com/store/one-west-kitchen-reno-52524629/122556759/?pickup=true",
+    "instagram": "https://www.instagram.com/onewestkitchen/",
+    "instagramHandle": "@onewestkitchen",
+    "facebook": "https://www.facebook.com/profile.php?id=61594752880885",
+    "yelp": "https://www.yelp.com/biz/one-west-kitchen-reno",
+    "googleReviews": "https://www.google.com/search?q=One+West+Kitchen+Reno+reviews",
+    "googleWriteReview": "https://www.google.com/search?q=One+West+Kitchen+501+W+1st+St+Reno+NV",
+    "directions": "https://www.google.com/maps/dir/?api=1&destination=One+West+Kitchen,+501+W+1st+St,+Reno,+NV+89503",
+    "mapEmbed": "https://www.google.com/maps?q=One+West+Kitchen,+501+W+1st+St,+Reno,+NV+89503&z=16&output=embed"
+  },
+  "ratings": {
+    "google": { "value": 4.8, "count": 31, "verified": false, "note": "Provisional — verify on Google before launch" },
+    "yelp": { "count": 23 }
+  },
+  "announcement": {
+    "enabled": true,
+    "text": "Special of the week: Italian Sandwich Combo — $16 + tax, with fries & a canned soda.",
+    "link": "/menu#daily-specials"
+  },
+  "settings": {
+    "showPrices": true,
+    "priceNote": "Prices shown are current DoorDash pickup prices and may differ in store. Pending restaurant approval.",
+    "demoCartEnabled": true
+  },
+  "credits": { "name": "Nexora Digital", "url": "https://www.nexoradigital.live" }
+}
