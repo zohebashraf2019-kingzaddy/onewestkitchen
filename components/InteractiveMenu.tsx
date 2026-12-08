@@ -79,7 +79,7 @@ export default function InteractiveMenu({ mode = "full" }: Props) {
   return (
     <div>
       {/* controls */}
-      <div className={`${mode === "full" ? "sticky top-[5rem] z-30 -mx-[clamp(1.1rem,4vw,3rem)] bg-char/85 px-[clamp(1.1rem,4vw,3rem)] py-4 backdrop-blur-xl" : ""}`}>
+      <div className={`${mode === "full" ? "sticky top-[4.75rem] z-30 -mx-[clamp(1.1rem,4vw,3rem)] bg-char/85 px-[clamp(1.1rem,4vw,3rem)] py-4 backdrop-blur-xl" : ""}`}>
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center">
           <LayoutGroup id={`tabs-${mode}`}>
             <div className="no-scrollbar -mx-1 flex flex-1 gap-2 overflow-x-auto px-1 py-1" role="tablist" aria-label="Menu categories">

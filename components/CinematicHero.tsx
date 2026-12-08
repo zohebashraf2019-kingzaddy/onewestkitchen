@@ -309,7 +309,7 @@ export default function CinematicHero() {
   return (
     <section
       ref={root}
-      className="relative h-[100svh] min-h-[640px] w-full overflow-hidden bg-char"
+      className={`relative w-full overflow-hidden bg-char ${restaurant.announcement.enabled ? "h-[calc(100svh-2rem)]" : "h-[100svh]"} min-h-[600px]`}
       aria-roledescription="carousel"
       aria-label="Signature dishes"
       onPointerDown={onPointerDown}
@@ -383,7 +383,7 @@ export default function CinematicHero() {
       </div>
 
       {/* copy */}
-      <div className="absolute inset-x-0 bottom-[8.5rem] z-[6] md:bottom-auto md:top-1/2 md:-translate-y-[38%]">
+      <div className="absolute inset-x-0 bottom-[9.5rem] z-[6] md:bottom-auto md:top-1/2 md:-translate-y-[38%]">
         <div className="container-x relative">
           {slides.map((sl, i) => (
             <div

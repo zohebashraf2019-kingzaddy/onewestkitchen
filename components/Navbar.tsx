@@ -40,7 +40,7 @@ export default function Navbar() {
   return (
     <>
       {restaurant.announcement.enabled && (
-        <div className="relative z-50 bg-flame px-4 py-2 text-center text-[0.72rem] font-bold tracking-wide text-char">
+        <div className="relative z-50 h-8 truncate whitespace-nowrap bg-flame px-4 text-center text-[0.72rem] font-bold leading-8 tracking-wide text-char">
           <Link href={restaurant.announcement.link} className="underline-offset-4 hover:underline">
             {restaurant.announcement.text}
           </Link>
