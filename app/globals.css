@@ -202,3 +202,19 @@
     display: none;
   }
 }
+
+/* Gallery: warm spotlight that follows the cursor across a tile */
+.gal-tile {
+  --mx: 50%;
+  --my: 40%;
+}
+.gal-spot {
+  background: radial-gradient(420px circle at var(--mx) var(--my), rgba(245, 196, 81, 0.22), rgba(233, 149, 38, 0.08) 40%, transparent 70%);
+  mix-blend-mode: screen;
+}
+@media (prefers-reduced-motion: reduce) {
+  .gal-tile,
+  .gal-tile * {
+    transition: none !important;
+  }
+}

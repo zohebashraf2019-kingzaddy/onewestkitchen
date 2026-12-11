@@ -114,7 +114,8 @@
       "image": "/menu/bacon-cheeseburger.webp",
       "featured": true,
       "popular": false,
-      "available": true
+      "available": true,
+      "imagePosition": "50% 55%"
     },
     {
       "id": "mushroom-swiss",
@@ -125,7 +126,8 @@
       "image": "/menu/mushroom-swiss.webp",
       "featured": false,
       "popular": false,
-      "available": true
+      "available": true,
+      "imagePosition": "50% 50%"
     },
     {
       "id": "the-western",
@@ -136,7 +138,8 @@
       "image": "/menu/the-western.webp",
       "featured": false,
       "popular": false,
-      "available": true
+      "available": true,
+      "imagePosition": "45% 50%"
     },
     {
       "id": "chopper",
@@ -164,23 +167,25 @@
       "id": "french-dip",
       "name": "One West French Dip",
       "category": "sandos",
-      "description": null,
+      "description": "Shaved roast beef and melted cheese on a toasted hoagie roll, served with warm au jus for dipping and a side of fries.",
       "price": 18.38,
       "image": "/menu/french-dip.webp",
       "featured": true,
       "popular": false,
-      "available": true
+      "available": true,
+      "imagePosition": "50% 60%"
     },
     {
       "id": "wallys-sando",
       "name": "Wally's Sando",
       "category": "sandos",
-      "description": "Served on a focaccia roll.",
+      "description": "Sliced turkey, fresh mozzarella, tomato, spinach and pesto aioli on a toasted rosemary focaccia roll, served with fries.",
       "price": 18.38,
       "image": "/menu/wallys-sando.webp",
       "featured": false,
       "popular": true,
-      "available": true
+      "available": true,
+      "imagePosition": "50% 45%"
     },
     {
       "id": "jjs-chicken-sando",
@@ -208,12 +213,13 @@
       "id": "reuben",
       "name": "Reuben Sandwich",
       "category": "sandos",
-      "description": null,
+      "description": "Stacked corned beef, sauerkraut and melted Swiss on grilled rye, served with fries.",
       "price": 18.38,
       "image": "/menu/reuben.webp",
       "featured": false,
       "popular": false,
-      "available": true
+      "available": true,
+      "imagePosition": "50% 60%"
     },
     {
       "id": "classic-blt",
@@ -235,18 +241,20 @@
       "image": "/menu/beef-saltado.webp",
       "featured": true,
       "popular": true,
-      "available": true
+      "available": true,
+      "imagePosition": "50% 62%"
     },
     {
       "id": "blackened-chicken",
       "name": "Blackened Chicken",
       "category": "all-day-specials",
-      "description": null,
+      "description": "Spice-blackened chicken breast with melted cheese, lettuce, tomato, red onion and pickles on a toasted brioche bun, served with fries.",
       "price": 19.64,
       "image": "/menu/blackened-chicken.webp",
       "featured": false,
       "popular": false,
-      "available": true
+      "available": true,
+      "imagePosition": "50% 50%"
     },
     {
       "id": "umami-bowl",
@@ -254,10 +262,11 @@
       "category": "all-day-specials",
       "description": "Beef or chicken cooked in teriyaki sauce with peppers, onion and broccoli, served over steamed rice.",
       "price": 24.22,
-      "image": "/gallery/umami-bowl-real.webp",
+      "image": "/menu/umami-bowl.webp",
       "featured": false,
       "popular": true,
-      "available": true
+      "available": true,
+      "imagePosition": "50% 50%"
     },
     {
       "id": "fajitas",
@@ -268,7 +277,8 @@
       "image": "/menu/fajitas.webp",
       "featured": false,
       "popular": false,
-      "available": true
+      "available": true,
+      "imagePosition": "50% 55%"
     },
     {
       "id": "chicken-tenders",
@@ -296,23 +306,25 @@
       "id": "penne-pasta",
       "name": "Penne Pasta",
       "category": "pasta",
-      "description": null,
+      "description": "Penne tossed in a creamy tomato sauce with chicken, mushrooms, spinach and sun-dried tomatoes, finished with parmesan.",
       "price": 24.22,
       "image": "/menu/penne-pasta.webp",
       "featured": false,
       "popular": false,
-      "available": true
+      "available": true,
+      "imagePosition": "50% 50%"
     },
     {
       "id": "fiesta-salad",
       "name": "Fiesta Salad",
       "category": "salads",
-      "description": null,
+      "description": "A crispy tortilla bowl filled with lettuce, grilled steak, shredded cheese, pico de gallo, sliced avocado and sour cream.",
       "price": 18.38,
       "image": "/menu/fiesta-salad.webp",
       "featured": false,
       "popular": false,
-      "available": true
+      "available": true,
+      "imagePosition": "50% 55%"
     },
     {
       "id": "flan",

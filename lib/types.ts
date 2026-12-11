@@ -100,6 +100,8 @@ export type HeroSlide = {
   steam: boolean;
 };
 
+export type GalleryCategory = "peruvian" | "bowls" | "burgers" | "sandos" | "pasta" | "plates" | "kitchen" | "place";
+
 export type GalleryItem = {
   type?: "image" | "video";
   src: string;
@@ -108,6 +110,14 @@ export type GalleryItem = {
   h: number;
   alt: string;
   label: string;
+  /** Filter group on the gallery page. */
+  category?: GalleryCategory;
+  /** One-line caption shown on hover and in the lightbox. */
+  caption?: string;
+  /** Links the photo to its dish on the menu (price + "see on menu"). */
+  menuId?: string;
+  /** Tile size in the editorial grid: hero = big feature, wide = landscape, tall = portrait (default). */
+  size?: "hero" | "wide" | "tall";
 };
 
 export type Review = {

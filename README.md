@@ -62,7 +62,9 @@ All order buttons go to the DoorDash pickup page (`links.order`). The menu's "or
 
 - [ ] Prices — taken from the DoorDash pickup menu (Dec 2026). The in-store board may differ.
 - [ ] Items without a confirmed price: Chicken Philly, Thai Chili Wings, French Fries, Flan, Iced Tea.
-- [ ] Descriptions for French Dip, JJ's Chicken Sando, Reuben, BLT, Blackened Chicken, Shrimp Alfredo, Penne, Fiesta Salad.
+- [ ] Descriptions for JJ's Chicken Sando, BLT and Shrimp Alfredo.
+- [ ] Confirm descriptions written from the kitchen photos (Dec 2026): French Dip, Reuben, Wally's Sando, Blackened Chicken, Penne, Fiesta Salad.
+- [ ] Gallery: is the chicken saltado on the menu (or a special)? Who is in the storefront selfie (`storefront-open.webp`)? Confirm we can feature him.
 - [ ] Google rating (4.8 / 31) — then set `ratings.google.verified: true` to publish it in structured data.
 - [ ] `data/story.json` — chef story draft.
 - [ ] Weekly special (Italian Sandwich Combo $16 + tax) — still current?
