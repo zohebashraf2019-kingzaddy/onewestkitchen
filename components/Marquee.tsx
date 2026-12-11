@@ -1,6 +1,6 @@
 import { FlameIcon } from "./Icons";
 
-const WORDS = ["Quality Food", "Lasting Experiences", "Proudly Serving the 775", "Beef Saltado", "Smash Burgers", "Philly Cheesesteaks", "Downtown Reno"];
+const WORDS = ["Five-Star Flavor", "Packed To Go", "Seats Waiting Inside", "Proudly Serving the 775", "Beef Saltado", "Smash Burgers", "Philly Cheesesteaks", "Downtown Reno"];
 
 export default function Marquee() {
   const row = [...WORDS, ...WORDS];

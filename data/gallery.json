@@ -62,25 +62,14 @@
     "menuId": "wallys-sando"
   },
   {
-    "type": "video",
-    "src": "/videos/philly-flattop.mp4",
-    "poster": "/videos/philly-flattop-poster.jpg",
-    "w": 720,
-    "h": 1050,
-    "alt": "Hoagie rolls toasting while steak, peppers and cheese melt on the flat-top",
-    "label": "Philly on the flat-top",
-    "category": "kitchen",
-    "caption": "Steak, peppers and onions meet melted cheese on the griddle.",
-    "menuId": "philly-cheesesteak"
-  },
-  {
-    "src": "/gallery/chef-walter.webp",
-    "w": 1200,
+    "src": "/menu/fiesta-salad.webp",
+    "w": 1258,
     "h": 1600,
-    "alt": "Chef-owner Walter Caceres holding a sandwich combo in the kitchen",
-    "label": "Chef Walter",
-    "category": "place",
-    "caption": "Chef-owner Walter Caceres in the kitchen."
+    "alt": "Crispy tortilla bowl filled with grilled steak, avocado slices, shredded cheese, pico de gallo and sour cream",
+    "label": "Fiesta Salad",
+    "category": "plates",
+    "caption": "A crispy tortilla bowl loaded with grilled steak, avocado, cheese, pico and sour cream.",
+    "menuId": "fiesta-salad"
   },
   {
     "type": "video",
@@ -95,14 +84,13 @@
     "menuId": "beef-saltado"
   },
   {
-    "src": "/menu/fiesta-salad.webp",
-    "w": 1258,
+    "src": "/gallery/chef-walter.webp",
+    "w": 1200,
     "h": 1600,
-    "alt": "Crispy tortilla bowl filled with grilled steak, avocado slices, shredded cheese, pico de gallo and sour cream",
-    "label": "Fiesta Salad",
-    "category": "plates",
-    "caption": "A crispy tortilla bowl loaded with grilled steak, avocado, cheese, pico and sour cream.",
-    "menuId": "fiesta-salad"
+    "alt": "Chef-owner Walter Caceres holding a sandwich combo in the kitchen",
+    "label": "Chef Walter",
+    "category": "place",
+    "caption": "Chef-owner Walter Caceres in the kitchen."
   },
   {
     "src": "/gallery/stacked-burger.webp",
@@ -123,6 +111,18 @@
     "category": "pasta",
     "caption": "Creamy tomato sauce, chicken, mushrooms and spinach, finished with parmesan.",
     "menuId": "penne-pasta"
+  },
+  {
+    "type": "video",
+    "src": "/videos/philly-flattop.mp4",
+    "poster": "/videos/philly-flattop-poster.jpg",
+    "w": 720,
+    "h": 1050,
+    "alt": "Hoagie rolls toasting while steak, peppers and cheese melt on the flat-top",
+    "label": "Philly on the flat-top",
+    "category": "kitchen",
+    "caption": "Steak, peppers and onions meet melted cheese on the griddle.",
+    "menuId": "philly-cheesesteak"
   },
   {
     "src": "/menu/smashed-fries.webp",

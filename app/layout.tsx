@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     template: "%s | One West Kitchen Reno",
   },
   description:
-    "One West Kitchen is a locally owned walk-up and takeout restaurant in downtown Reno's Riverwalk District serving beef saltado, smash burgers, Philly cheesesteaks, shrimp alfredo and loaded smashed fries. Order pickup online.",
+    "One West Kitchen serves restaurant-quality food to go in downtown Reno's Riverwalk District: beef saltado, smash burgers, Philly cheesesteaks, shrimp alfredo and loaded smashed fries. Order pickup online or grab a seat inside.",
   keywords: [
     "One West Kitchen Reno",
     "restaurants in downtown Reno",

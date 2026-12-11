@@ -1,15 +1,27 @@
 {
   "_comment": "Draft story for Walter to review and edit. Keep only facts the owner confirms.",
-  "headline": ["The heart", "behind the heat."],
-  "intro": "Established in 2026, One West Kitchen brings together familiar comfort food and Peruvian-inspired flavors in the heart of downtown Reno. Led by local chef Walter Caceres, the kitchen celebrates bold flavors, quality food and lasting experiences for the 775 community.",
+  "headline": [
+    "The heart",
+    "behind the heat."
+  ],
+  "intro": "One West Kitchen cooks restaurant-quality food, the kind you'd expect from a sit-down dining room, and packs it to go. Chef Walter Caceres opened the kitchen in downtown Reno in 2026, pairing familiar comfort food with Peruvian-inspired specialties, all made to order.",
   "paragraphs": [
-    "Walter opened One West Kitchen in October 2026 as a walk-up spot on the edge of the Riverwalk District — a place where a Peruvian-style beef saltado sits on the same menu as a smash burger, a Philly cheesesteak and a basket of loaded fries.",
-    "It's built for the way downtown eats: order at the window, grab one of the few seats inside, or take it to go. There's a special of the week on the chalkboard, and Walter shares it first on Instagram.",
-    "Most of all, One West Kitchen is about community. To everyone in the 775 who has stopped by, ordered online and spread the word — thank you. Things are only going to get better from here."
+    "We're a small, locally owned kitchen, and right now takeout is how we serve most of Reno. Every plate gets the same care whether it's headed to your table or into a to-go box: marinated steak, housemade patties and sauces, cooked fresh on the flat-top and in the pan.",
+    "You can order pickup through DoorDash, but you're always welcome to come by. Walk up to the window, grab a comfortable seat inside and enjoy your food hot off the line. A Peruvian-style beef saltado sits on the same menu as a smash burger, a Philly cheesesteak and a basket of loaded fries.",
+    "Most of all, One West Kitchen is about people. Whether it's your first visit or your fiftieth, we welcome you with open arms. To everyone in the 775 who has stopped by, ordered online and spread the word: thank you. Things are only going to get better from here."
   ],
   "values": [
-    { "title": "Quality food", "text": "Housemade patties, marinated steak and plates cooked to order on the flat-top and in the pan." },
-    { "title": "Two kitchens, one menu", "text": "American comfort classics next to Peruvian-inspired specialties like beef saltado." },
-    { "title": "Proudly serving the 775", "text": "Locally owned and operated in downtown Reno, made for our neighbors." }
+    {
+      "title": "Five-star flavor",
+      "text": "Restaurant-quality cooking: marinated steak, housemade patties and plates made to order, never sitting under a heat lamp."
+    },
+    {
+      "title": "Packed with care",
+      "text": "Built to travel, so your saltado and fries taste as good at home as they do at our counter."
+    },
+    {
+      "title": "Open arms, open seats",
+      "text": "Order on DoorDash or come grab a bite. Our seating area is always ready, and so are we."
+    }
   ]
 }

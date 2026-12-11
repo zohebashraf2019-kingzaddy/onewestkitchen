@@ -28,6 +28,8 @@ export type Restaurant = {
   owner: string;
   ownerTitle: string;
   slogan: string;
+  /** One-line explanation of the motto (shown in the Our Promise band). */
+  sloganSub?: string;
   secondarySlogan: string;
   cuisine: string[];
   service: string[];

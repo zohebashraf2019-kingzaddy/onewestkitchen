@@ -19,7 +19,7 @@ export default function MenuPage() {
         eyebrow="Our Menu"
         title="Eat like"
         accent="a local."
-        sub={`American comfort food and Peruvian-inspired specialties. Walk up, take out or order pickup online. ${restaurant.secondarySlogan}`}
+        sub={`American comfort food and Peruvian-inspired specialties. Order pickup online, take it to go or grab a seat inside. ${restaurant.secondarySlogan}`}
       />
       <section className="container-x pb-32">
         <InteractiveMenu mode="full" />

@@ -33,7 +33,7 @@ export default function FinalCTA() {
             </span>
           ))}
         </h2>
-        <p className="mx-auto mt-8 max-w-xl font-serif text-2xl italic text-cream">Your next favorite bite is waiting in the heart of downtown Reno.</p>
+        <p className="mx-auto mt-8 max-w-xl font-serif text-2xl italic text-cream">Order it to go or grab a seat inside. Your next favorite bite is waiting in downtown Reno.</p>
         <div className="mt-10 flex flex-wrap justify-center gap-3">
           <MagneticButton href={restaurant.links.order} target="_blank" rel="noopener noreferrer" className="btn btn-flame">
             Order now

@@ -27,7 +27,8 @@ const ORDER: GalleryCategory[] = ["peruvian", "bowls", "burgers", "sandos", "pas
 const pad = (n: number) => String(n).padStart(2, "0");
 
 /** Tile footprint in the editorial grid (grid-auto-flow: dense fills the gaps). */
-function span(g: GalleryItem) {
+function span(g: GalleryItem, wide = false) {
+  if (wide) return "col-span-2 row-span-2";
   if (g.size === "hero") return "col-span-2 row-span-3 md:row-span-4";
   if (g.size === "wide" || g.w > g.h * 1.15) return "col-span-2 row-span-2";
   return "col-span-1 row-span-2";
@@ -37,10 +38,13 @@ export default function FoodGallery({
   limit,
   showHeading = true,
   showFilters = false,
+  moreHref,
 }: {
   limit?: number;
   showHeading?: boolean;
   showFilters?: boolean;
+  /** Shows a "see the full gallery" button under the grid. */
+  moreHref?: string;
 }) {
   const all: GalleryItem[] = useMemo(() => (limit ? gallery.slice(0, limit) : gallery), [limit]);
   const [filter, setFilter] = useState<GalleryCategory | "all">("all");
@@ -123,13 +127,24 @@ export default function FoodGallery({
                 exit={{ opacity: 0, scale: 0.94 }}
                 viewport={{ once: true, margin: "-8% 0px" }}
                 transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1], delay: (i % 4) * 0.05 }}
-                className={span(g)}
+                className={span(g, Boolean(limit) && !showFilters && i >= 5)}
               >
                 <Tile g={g} index={all.indexOf(g) + 1} onOpen={() => setOpen(i)} />
               </motion.li>
             ))}
           </AnimatePresence>
         </motion.ul>
+
+        {moreHref && gallery.length > all.length && (
+          <div className="mt-14 flex flex-col items-center gap-4 text-center md:mt-20">
+            <p className="font-serif text-xl italic text-cream md:text-2xl">There&apos;s plenty more where that came from.</p>
+            <Link href={moreHref} className="btn btn-flame group">
+              See the full gallery
+              <span className="rounded-full bg-char/15 px-2.5 py-0.5 text-xs">+{gallery.length - all.length}</span>
+              <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+            </Link>
+          </div>
+        )}
       </Reveal>
 
       <AnimatePresence>
@@ -188,7 +203,7 @@ function Tile({ g, index, onOpen }: { g: GalleryItem; index: number; onOpen: () 
       )}
 
       <span className="absolute inset-x-3 bottom-3 md:inset-x-5 md:bottom-5">
-        <span className={`display block text-offwhite ${hero ? "text-4xl md:text-6xl" : "text-xl md:text-2xl"}`}>{g.label}</span>
+        <span className={`display block text-offwhite ${hero ? "text-4xl md:text-6xl" : "text-lg sm:text-xl md:text-2xl"}`}>{g.label}</span>
         {g.caption && (
           <span
             className={`mt-2 block max-w-md text-xs leading-relaxed text-offwhite/80 md:text-sm ${

@@ -5,10 +5,11 @@
   "openedLabel": "October 2026",
   "owner": "Walter Caceres",
   "ownerTitle": "Chef & Owner",
-  "slogan": "Quality Food. Lasting Experiences.",
+  "slogan": "Five-Star Flavor. Packed To Go.",
+  "sloganSub": "Restaurant-quality plates, cooked to order and packed with care, or enjoyed at a table inside. Our doors, and our arms, are always open.",
   "secondarySlogan": "Proudly Serving the 775.",
   "cuisine": ["American comfort food", "Peruvian-inspired specialties"],
-  "service": ["Walk-up", "Takeout", "Online ordering"],
+  "service": ["Takeout", "Dine-in seating", "Walk-up", "Online ordering (DoorDash)"],
   "priceRange": "$10–20",
   "address": {
     "street": "501 W First St",
