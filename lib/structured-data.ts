@@ -50,7 +50,7 @@ export function restaurantSchema() {
     acceptsReservations: false,
     hasMenu: `${siteUrl}/menu`,
     potentialAction: { "@type": "OrderAction", target: r.links.order },
-    sameAs: [r.links.instagram, r.links.facebook, r.links.yelp],
+    sameAs: [r.links.instagram, r.links.facebook, r.links.tiktok, r.links.yelp],
     // Rating is only published once verified (see data/restaurant.json → ratings.google.verified)
     aggregateRating: r.ratings.google.verified
       ? { "@type": "AggregateRating", ratingValue: r.ratings.google.value, reviewCount: r.ratings.google.count }

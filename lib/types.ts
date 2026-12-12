@@ -58,6 +58,7 @@ export type Restaurant = {
     instagram: string;
     instagramHandle: string;
     facebook: string;
+    tiktok: string;
     yelp: string;
     googleReviews: string;
     googleWriteReview: string;

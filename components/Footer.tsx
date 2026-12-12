@@ -3,7 +3,7 @@ import Image from "next/image";
 import { restaurant, fullAddress } from "@/lib/data";
 import { groupHours } from "@/lib/business-hours";
 import { navLinks } from "@/lib/site";
-import { FacebookIcon, InstagramIcon } from "./Icons";
+import { FacebookIcon, InstagramIcon, TikTokIcon, YelpIcon } from "./Icons";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -23,6 +23,12 @@ export default function Footer() {
             </a>
             <a href={restaurant.links.facebook} target="_blank" rel="noopener noreferrer" aria-label="One West Kitchen on Facebook" className="grid h-11 w-11 place-items-center rounded-full border border-offwhite/15 hover:border-flame hover:text-flame">
               <FacebookIcon />
+            </a>
+            <a href={restaurant.links.tiktok} target="_blank" rel="noopener noreferrer" aria-label="One West Kitchen on TikTok" className="grid h-11 w-11 place-items-center rounded-full border border-offwhite/15 hover:border-flame hover:text-flame">
+              <TikTokIcon />
+            </a>
+            <a href={restaurant.links.yelp} target="_blank" rel="noopener noreferrer" aria-label="One West Kitchen on Yelp" className="grid h-11 w-11 place-items-center rounded-full border border-offwhite/15 hover:border-flame hover:text-flame">
+              <YelpIcon />
             </a>
           </div>
         </div>

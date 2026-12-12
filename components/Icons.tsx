@@ -16,6 +16,22 @@ export function FacebookIcon({ className = "h-5 w-5" }: { className?: string }) 
   );
 }
 
+export function TikTokIcon({ className = "h-5 w-5" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
+      <path d="M16.6 3c.3 2.2 1.6 3.6 3.9 3.8v2.6c-1.4.1-2.7-.3-3.9-1v6.1c0 3.6-2.6 6.1-6 6.1-3.2 0-5.7-2.4-5.7-5.6 0-3.6 3.1-6.2 6.8-5.6v2.8c-1.8-.4-3.9.6-3.9 2.8 0 1.6 1.2 2.8 2.8 2.8 1.8 0 3-1.2 3-3.3V3h3z" />
+    </svg>
+  );
+}
+
+export function YelpIcon({ className = "h-5 w-5" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" className={className} aria-hidden="true">
+      <path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6-4.5-4.2 6.1-.7L12 3z" />
+    </svg>
+  );
+}
+
 export function FlameIcon({ className = "h-5 w-5" }: { className?: string }) {
   return (
     <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
