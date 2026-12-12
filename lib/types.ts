@@ -8,6 +8,8 @@ export type MenuItem = {
   price: number | null;
   priceNote?: string;
   image: string | null;
+  /** Descriptive alt text for the photo (what is actually visible). Falls back to the item name. */
+  imageAlt?: string;
   imagePosition?: string;
   featured: boolean;
   popular: boolean;

@@ -26,10 +26,10 @@
     "src": "/menu/umami-bowl.webp",
     "w": 1414,
     "h": 1600,
-    "alt": "Chicken umami bowl with carrots, peppers and onions around a dome of rice, topped with green onion and black sesame",
+    "alt": "Chicken umami bowl with red and green peppers and onions around a dome of rice, topped with green onion and black sesame",
     "label": "Chicken Umami Bowl",
     "category": "bowls",
-    "caption": "Teriyaki chicken, peppers, carrots and onion over steamed rice, finished with green onion and sesame.",
+    "caption": "Teriyaki chicken, peppers and onion over steamed rice, finished with green onion and sesame.",
     "menuId": "umami-bowl"
   },
   {
@@ -96,11 +96,12 @@
     "src": "/gallery/stacked-burger.webp",
     "w": 1600,
     "h": 1016,
-    "alt": "Tall burger stacked with beef patty, melted cheese, thick-cut meat, tomato, onion and lettuce on a brioche bun",
-    "label": "Stacked High",
+    "alt": "Bacon cheeseburger stacked with a beef patty, bacon, melted American cheese, tomato and lettuce on a brioche bun",
+    "label": "Bacon Cheeseburger, up close",
     "category": "burgers",
-    "caption": "Built tall and messy, the way a burger should be.",
-    "size": "wide"
+    "caption": "Housemade patty, applewood bacon and melted American, stacked tall.",
+    "size": "wide",
+    "menuId": "bacon-cheeseburger"
   },
   {
     "src": "/menu/penne-pasta.webp",
@@ -128,7 +129,7 @@
     "src": "/menu/smashed-fries.webp",
     "w": 900,
     "h": 900,
-    "alt": "Smashed fries loaded with cheese and toppings",
+    "alt": "Smashed fries loaded with melted cheese, chopped beef and grilled onions in a checkered basket",
     "label": "Smashed Fries",
     "category": "plates",
     "caption": "Our famous loaded smash fries.",
@@ -163,7 +164,7 @@
     "alt": "Chicken saltado with red onions and fries beside steamed rice and a lemon wedge",
     "label": "Chicken Saltado",
     "category": "peruvian",
-    "caption": "The saltado treatment with tender chicken."
+    "caption": "The saltado treatment with tender chicken. Ask at the counter."
   },
   {
     "type": "video",
@@ -225,7 +226,7 @@
     "src": "/menu/philly-cheesesteak.webp",
     "w": 900,
     "h": 900,
-    "alt": "Philly cheesesteak with peppers and melted cheese",
+    "alt": "Philly cheesesteak with grilled steak, melted cheese and bell peppers on a hoagie roll",
     "label": "Philly Cheesesteak",
     "category": "sandos",
     "caption": "Grilled steak, pepper jack, onions and peppers.",
@@ -235,7 +236,7 @@
     "src": "/menu/reuben.webp",
     "w": 1200,
     "h": 1600,
-    "alt": "Reuben sandwich on grilled rye with stacked corned beef, sauerkraut and melted Swiss, beside fries",
+    "alt": "Reuben sandwich stacked with corned beef and melted cheese on toasted bread, beside seasoned fries",
     "label": "Reuben",
     "category": "sandos",
     "caption": "Stacked corned beef, sauerkraut and melted Swiss on grilled rye.",
@@ -245,7 +246,7 @@
     "src": "/gallery/umami-bowl-beef.webp",
     "w": 1312,
     "h": 1600,
-    "alt": "Beef umami bowl with carrots, red peppers, onions and broccoli over rice, topped with sesame and green onion",
+    "alt": "Beef umami bowl with red peppers, red onion and broccoli over rice, topped with green onion",
     "label": "Beef Umami Bowl",
     "category": "bowls",
     "caption": "Same bowl, beef style.",
@@ -306,10 +307,10 @@
     "src": "/menu/shrimp-alfredo.webp",
     "w": 900,
     "h": 900,
-    "alt": "Shrimp alfredo pasta topped with parmesan and parsley",
+    "alt": "Shrimp alfredo linguine topped with parmesan and parsley in a takeout tin",
     "label": "Shrimp Alfredo",
     "category": "pasta",
-    "caption": "Creamy alfredo with tender shrimp.",
+    "caption": "Creamy alfredo linguine with tender shrimp.",
     "menuId": "shrimp-alfredo"
   },
   {
@@ -326,10 +327,10 @@
     "src": "/gallery/umami-bowl-shrimp.webp",
     "w": 900,
     "h": 1600,
-    "alt": "Umami bowl with shrimp, chicken, broccoli and carrots over rice with sesame",
-    "label": "Shrimp & Chicken Bowl",
+    "alt": "Umami bowl topped with shrimp, broccoli and red peppers over steamed rice",
+    "label": "Shrimp Umami Bowl",
     "category": "bowls",
-    "caption": "Shrimp and chicken in a glossy teriyaki glaze over rice.",
+    "caption": "The umami bowl, shrimp style, glazed and served over rice.",
     "menuId": "umami-bowl"
   },
   {

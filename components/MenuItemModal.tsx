@@ -61,7 +61,7 @@ export default function MenuItemModal({ item, onClose }: { item: MenuItem | null
             </button>
             <div className="relative aspect-[16/10] w-full bg-char">
               {item.image ? (
-                <Image src={item.image} alt={item.name} fill sizes="(max-width: 768px) 100vw, 672px" className="object-cover" style={item.imagePosition ? { objectPosition: item.imagePosition } : undefined} />
+                <Image src={item.image} alt={item.imageAlt ?? item.name} fill sizes="(max-width: 768px) 100vw, 672px" className="object-cover" style={item.imagePosition ? { objectPosition: item.imagePosition } : undefined} />
               ) : (
                 <div className="grid h-full place-items-center">
                   <Image src="/branding/logo-mark-light.png" alt="" width={780} height={710} className="h-28 w-auto opacity-30" />

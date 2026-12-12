@@ -57,7 +57,7 @@ function Visual({ slide, priority }: { slide: HeroSlide; priority: boolean }) {
     );
   }
   return (
-    <div className="relative mx-auto w-full" style={{ aspectRatio: `${v.width} / ${v.height}` }}>
+    <div className="relative mx-auto max-h-full w-[80%] md:w-full" style={{ aspectRatio: `${v.width} / ${v.height}` }}>
       <div className="absolute inset-x-[10%] bottom-[2%] h-[22%] rounded-[50%] bg-black/55 blur-2xl" />
       <Image
         src={v.src}

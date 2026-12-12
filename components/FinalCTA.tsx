@@ -23,7 +23,7 @@ export default function FinalCTA() {
   );
   return (
     <section ref={ref} className="relative isolate flex min-h-[100svh] items-center overflow-hidden py-32">
-      <Image src="/hero/hero-fries-full.webp" alt="" fill sizes="100vw" className="cta-img -z-10 object-cover" />
+      <Image src="/gallery/stacked-burger.webp" alt="" fill sizes="100vw" className="cta-img -z-10 object-cover" />
       <div className="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_50%_50%,rgba(20,20,20,0.55),rgba(20,20,20,0.92))]" />
       <div className="container-x text-center">
         <h2 className="display text-[18vw] leading-[0.85] md:text-[12vw]">

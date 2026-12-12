@@ -16,7 +16,7 @@ export default function MenuCard({ item, onDetails }: { item: MenuItem; onDetail
         {item.image ? (
           <Image
             src={item.image}
-            alt={item.name}
+            alt={item.imageAlt ?? item.name}
             fill
             sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
             className="object-cover transition-transform duration-700 ease-out group-hover:scale-110"

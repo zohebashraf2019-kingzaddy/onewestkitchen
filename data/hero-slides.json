@@ -4,12 +4,33 @@
     "kicker": "01 — Peruvian-inspired",
     "word": "SALTADO",
     "dish": "Beef Saltado",
-    "headline": ["BOLD FLAVORS.", "RENO ROOTS."],
+    "headline": [
+      "BOLD FLAVORS.",
+      "RENO ROOTS."
+    ],
     "description": "Peruvian-inspired marinated beef, sautéed vegetables, golden fries and steamed rice, brought together with bold savory flavors.",
-    "colors": ["#C64D1D", "#741F1F", "#2a0b09"],
+    "colors": [
+      "#C64D1D",
+      "#741F1F",
+      "#2a0b09"
+    ],
     "accent": "#F5C451",
-    "visual": { "type": "cutout", "src": "/hero/saltado.webp", "width": 1100, "height": 494, "alt": "Beef saltado with sliced beef, red onions, tomatoes, fries and white rice" },
-    "ingredients": ["onion", "tomato", "cilantro", "fry", "cilantro", "onion", "fry"],
+    "visual": {
+      "type": "cutout",
+      "src": "/hero/saltado-real.webp",
+      "width": 1157,
+      "height": 891,
+      "alt": "One West Kitchen beef saltado: sirloin, red onions, tomatoes and fries beside steamed rice and a lemon wedge"
+    },
+    "ingredients": [
+      "onion",
+      "tomato",
+      "cilantro",
+      "fry",
+      "cilantro",
+      "onion",
+      "fry"
+    ],
     "steam": true
   },
   {
@@ -17,9 +38,16 @@
     "kicker": "02 — Smash-style classics",
     "word": "BURGERS",
     "dish": "Bacon Cheeseburger",
-    "headline": ["BIG BITES.", "REAL FLAVOR."],
+    "headline": [
+      "BIG BITES.",
+      "REAL FLAVOR."
+    ],
     "description": "A juicy beef patty, crispy bacon, melted American cheese, fresh vegetables and signature sauce.",
-    "colors": ["#F5C451", "#E99526", "#7a3a0c"],
+    "colors": [
+      "#F5C451",
+      "#E99526",
+      "#7a3a0c"
+    ],
     "accent": "#741F1F",
     "visual": {
       "type": "burger",
@@ -34,7 +62,15 @@
       "height": 937,
       "alt": "Bacon cheeseburger layers floating apart: sesame bun, red onion, bacon, beef patty, lettuce and bottom bun"
     },
-    "ingredients": ["sesame", "pickle", "fry", "sesame", "tomato", "sesame", "fry"],
+    "ingredients": [
+      "sesame",
+      "pickle",
+      "fry",
+      "sesame",
+      "tomato",
+      "sesame",
+      "fry"
+    ],
     "steam": false
   },
   {
@@ -42,12 +78,32 @@
     "kicker": "03 — Off the flat-top",
     "word": "PHILLY",
     "dish": "Philly Cheesesteak",
-    "headline": ["STACKED", "WITH FLAVOR."],
+    "headline": [
+      "STACKED",
+      "WITH FLAVOR."
+    ],
     "description": "Grilled steak, melted cheese, sautéed onions and bell peppers served on a hoagie roll.",
-    "colors": ["#3a2410", "#141414", "#0a0a0a"],
+    "colors": [
+      "#3a2410",
+      "#141414",
+      "#0a0a0a"
+    ],
     "accent": "#E99526",
-    "visual": { "type": "cutout", "src": "/hero/philly.webp", "width": 1100, "height": 591, "alt": "Philly cheesesteak on a toasted hoagie roll with melted cheese and peppers" },
-    "ingredients": ["pepper", "onion", "pepper", "cilantro", "pepper", "onion"],
+    "visual": {
+      "type": "masked",
+      "src": "/menu/philly-cheesesteak.webp",
+      "width": 852,
+      "height": 852,
+      "alt": "One West Kitchen Philly cheesesteak with grilled steak, melted cheese and bell peppers on a hoagie roll"
+    },
+    "ingredients": [
+      "pepper",
+      "onion",
+      "pepper",
+      "cilantro",
+      "pepper",
+      "onion"
+    ],
     "steam": true
   },
   {
@@ -55,13 +111,34 @@
     "kicker": "04 — Creamy & comforting",
     "word": "ALFREDO",
     "dish": "Shrimp Alfredo",
-    "headline": ["COMFORT IN", "EVERY BITE."],
-    "description": "Creamy pasta, tender shrimp, parmesan, parsley and a crack of black pepper.",
-    "colors": ["#FFF4C2", "#a7a36a", "#4c5a2a"],
+    "headline": [
+      "COMFORT IN",
+      "EVERY BITE."
+    ],
+    "description": "Creamy alfredo linguine with tender shrimp, finished with parmesan and parsley.",
+    "colors": [
+      "#FFF4C2",
+      "#a7a36a",
+      "#4c5a2a"
+    ],
     "accent": "#741F1F",
     "dark": false,
-    "visual": { "type": "plate", "src": "/hero/alfredo-plate.webp", "width": 900, "height": 900, "alt": "Shrimp alfredo pasta on a dark plate, seen from above" },
-    "ingredients": ["parsley", "pepper-corn", "parsley", "parmesan", "parsley", "pepper-corn", "parmesan"],
+    "visual": {
+      "type": "masked",
+      "src": "/menu/shrimp-alfredo.webp",
+      "width": 852,
+      "height": 852,
+      "alt": "One West Kitchen shrimp alfredo linguine finished with parmesan and parsley"
+    },
+    "ingredients": [
+      "parsley",
+      "pepper-corn",
+      "parsley",
+      "parmesan",
+      "parsley",
+      "pepper-corn",
+      "parmesan"
+    ],
     "steam": true
   },
   {
@@ -69,12 +146,32 @@
     "kicker": "05 — The famous one",
     "word": "LOADED",
     "dish": "Smashed Fries",
-    "headline": ["NOT YOUR", "AVERAGE FRIES."],
-    "description": "Golden loaded fries with signature sauce and toppings, served in a red-and-white checkered basket.",
-    "colors": ["#741F1F", "#3b1111", "#141414"],
+    "headline": [
+      "NOT YOUR",
+      "AVERAGE FRIES."
+    ],
+    "description": "Our famous smash fries loaded with chopped beef, applewood bacon, sautéed onions and melted cheese.",
+    "colors": [
+      "#741F1F",
+      "#3b1111",
+      "#141414"
+    ],
     "accent": "#F5C451",
-    "visual": { "type": "masked", "src": "/hero/hero-fries-full.webp", "width": 1600, "height": 1600, "alt": "Loaded fries with melted cheese and bacon in a checkered paper basket" },
-    "ingredients": ["fry", "pepper", "fry", "fry", "cilantro", "fry"],
+    "visual": {
+      "type": "masked",
+      "src": "/menu/smashed-fries.webp",
+      "width": 852,
+      "height": 852,
+      "alt": "One West Kitchen smashed fries loaded with melted cheese, chopped beef, bacon and onions in a checkered basket"
+    },
+    "ingredients": [
+      "fry",
+      "pepper",
+      "fry",
+      "fry",
+      "cilantro",
+      "fry"
+    ],
     "steam": false
   }
 ]

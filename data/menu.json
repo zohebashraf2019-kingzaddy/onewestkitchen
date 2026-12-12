@@ -1,17 +1,54 @@
 {
   "_comment": "Single source of truth for the menu. Edit here (or export from /admin) and redeploy. price: number in USD or null to hide. Prices are DoorDash pickup prices and need restaurant approval before launch.",
   "categories": [
-    { "id": "daily-specials", "name": "Daily Specials", "blurb": "Updated by Walter every week — follow @onewestkitchen for the latest." },
-    { "id": "appetizers", "name": "Appetizers & Sides" },
-    { "id": "burgers", "name": "Burgers" },
-    { "id": "sandos", "name": "Sandos & Cheesesteaks" },
-    { "id": "all-day-specials", "name": "All-Day Specials" },
-    { "id": "pasta", "name": "Pasta" },
-    { "id": "salads", "name": "Salads" },
-    { "id": "kids", "name": "Kids Menu", "blurb": "Kids options are available in store — ask at the counter." },
-    { "id": "desserts", "name": "Desserts" },
-    { "id": "beverages", "name": "Beverages", "blurb": "More drinks available in store." },
-    { "id": "extras", "name": "Extras", "blurb": "Add-ons and extras are available when you order online." }
+    {
+      "id": "daily-specials",
+      "name": "Daily Specials",
+      "blurb": "Updated by Walter every week — follow @onewestkitchen for the latest."
+    },
+    {
+      "id": "appetizers",
+      "name": "Appetizers & Sides"
+    },
+    {
+      "id": "burgers",
+      "name": "Burgers"
+    },
+    {
+      "id": "sandos",
+      "name": "Sandos & Cheesesteaks"
+    },
+    {
+      "id": "all-day-specials",
+      "name": "All-Day Specials"
+    },
+    {
+      "id": "pasta",
+      "name": "Pasta"
+    },
+    {
+      "id": "salads",
+      "name": "Salads"
+    },
+    {
+      "id": "kids",
+      "name": "Kids Menu",
+      "blurb": "Kids options are available in store — ask at the counter."
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts"
+    },
+    {
+      "id": "beverages",
+      "name": "Beverages",
+      "blurb": "More drinks available in store."
+    },
+    {
+      "id": "extras",
+      "name": "Extras",
+      "blurb": "Add-ons and extras are available when you order online."
+    }
   ],
   "items": [
     {
@@ -22,6 +59,7 @@
       "price": 16,
       "priceNote": "+ tax",
       "image": "/menu/italian-sandwich-combo.webp",
+      "imageAlt": "Chef Walter holding an Italian sandwich combo with fries in a checkered basket",
       "imagePosition": "50% 50%",
       "featured": true,
       "popular": false,
@@ -35,6 +73,7 @@
       "description": "Our famous smash fries, loaded with a chopped fresh beef patty, chopped applewood smoked bacon and sautéed onions.",
       "price": 14.7,
       "image": "/menu/smashed-fries.webp",
+      "imageAlt": "Smashed fries loaded with melted cheese, chopped beef and grilled onions in a checkered basket",
       "featured": true,
       "popular": false,
       "available": true
@@ -57,6 +96,7 @@
       "description": "Golden, crispy calamari rings garnished with herbs, served with a lemon wedge.",
       "price": 12.29,
       "image": "/menu/fried-calamari.webp",
+      "imageAlt": "Golden fried calamari rings with a lemon wedge",
       "featured": false,
       "popular": false,
       "available": true
@@ -68,6 +108,7 @@
       "description": "8 seasoned oven-baked chicken wings with your choice of sauce.",
       "price": 12.29,
       "image": "/menu/wings-traditional.webp",
+      "imageAlt": "Oven-baked chicken wings in red sauce with carrot and celery sticks",
       "featured": false,
       "popular": false,
       "available": true
@@ -112,6 +153,7 @@
       "description": "Housemade 6 oz beef patty, applewood bacon, American cheese, lettuce, tomato, onion, pickles and signature sauce.",
       "price": 17.19,
       "image": "/menu/bacon-cheeseburger.webp",
+      "imageAlt": "Bacon cheeseburger with American cheese, lettuce, red onion and tomato beside seasoned fries in a checkered basket",
       "featured": true,
       "popular": false,
       "available": true,
@@ -124,6 +166,7 @@
       "description": "Grilled mushrooms, grilled onions, Swiss cheese, lettuce, tomato and garlic aioli.",
       "price": 17.19,
       "image": "/menu/mushroom-swiss.webp",
+      "imageAlt": "Mushroom Swiss burger with grilled mushrooms and melted Swiss on a brioche bun beside seasoned fries",
       "featured": false,
       "popular": false,
       "available": true,
@@ -136,6 +179,7 @@
       "description": "Onion rings, American cheese, bacon and BBQ.",
       "price": 17.19,
       "image": "/menu/the-western.webp",
+      "imageAlt": "The Western burger with bacon, melted American cheese and BBQ sauce beside seasoned fries",
       "featured": false,
       "popular": false,
       "available": true,
@@ -148,6 +192,7 @@
       "description": "Housemade 6 oz chopped burger patty, chopped bacon, grilled onions, American cheese, mayo, lettuce and tomato.",
       "price": 17.19,
       "image": "/menu/chopper.webp",
+      "imageAlt": "Chopper sandwich halves with chopped beef and bacon next to fries in a takeout tin",
       "featured": false,
       "popular": false,
       "available": true
@@ -159,6 +204,7 @@
       "description": "Thinly sliced grilled steak, pepper jack cheese, sautéed onions and bell peppers on a hoagie roll.",
       "price": 15.93,
       "image": "/menu/philly-cheesesteak.webp",
+      "imageAlt": "Philly cheesesteak with grilled steak, melted cheese and bell peppers on a hoagie roll",
       "featured": true,
       "popular": false,
       "available": true
@@ -170,6 +216,7 @@
       "description": "Shaved roast beef and melted cheese on a toasted hoagie roll, served with warm au jus for dipping and a side of fries.",
       "price": 18.38,
       "image": "/menu/french-dip.webp",
+      "imageAlt": "One West French Dip on a toasted roll with a cup of au jus and seasoned fries",
       "featured": true,
       "popular": false,
       "available": true,
@@ -182,6 +229,7 @@
       "description": "Sliced turkey, fresh mozzarella, tomato, spinach and pesto aioli on a toasted rosemary focaccia roll, served with fries.",
       "price": 18.38,
       "image": "/menu/wallys-sando.webp",
+      "imageAlt": "Wally's Sando cut in half to show turkey, fresh mozzarella, tomato and spinach on rosemary focaccia",
       "featured": false,
       "popular": true,
       "available": true,
@@ -194,6 +242,7 @@
       "description": null,
       "price": 19.64,
       "image": "/menu/jjs-chicken-sando.webp",
+      "imageAlt": "JJ's Chicken Sando on a toasted roll with seasoned fries in a checkered basket",
       "featured": false,
       "popular": false,
       "available": true
@@ -216,6 +265,7 @@
       "description": "Stacked corned beef, sauerkraut and melted Swiss on grilled rye, served with fries.",
       "price": 18.38,
       "image": "/menu/reuben.webp",
+      "imageAlt": "Reuben sandwich stacked with corned beef and melted cheese, served with seasoned fries",
       "featured": false,
       "popular": false,
       "available": true,
@@ -228,6 +278,7 @@
       "description": null,
       "price": 15.93,
       "image": "/menu/classic-blt.webp",
+      "imageAlt": "Classic BLT with crispy bacon and lettuce on toasted bread",
       "featured": false,
       "popular": false,
       "available": true
@@ -239,6 +290,7 @@
       "description": "Marinated sirloin flat steak loaded with fresh tomatoes, red onions, cilantro and French fries, served with steamed rice.",
       "price": 20.85,
       "image": "/menu/beef-saltado.webp",
+      "imageAlt": "Beef saltado with sirloin, red onions, tomatoes and fries beside steamed rice and a lemon wedge",
       "featured": true,
       "popular": true,
       "available": true,
@@ -251,6 +303,7 @@
       "description": "Spice-blackened chicken breast with melted cheese, lettuce, tomato, red onion and pickles on a toasted brioche bun, served with fries.",
       "price": 19.64,
       "image": "/menu/blackened-chicken.webp",
+      "imageAlt": "Blackened chicken sandwich with melted cheese on a toasted brioche bun beside seasoned fries",
       "featured": false,
       "popular": false,
       "available": true,
@@ -263,6 +316,7 @@
       "description": "Beef or chicken cooked in teriyaki sauce with peppers, onion and broccoli, served over steamed rice.",
       "price": 24.22,
       "image": "/menu/umami-bowl.webp",
+      "imageAlt": "Chicken umami bowl with peppers and onions around steamed rice, topped with green onion and black sesame",
       "featured": false,
       "popular": true,
       "available": true,
@@ -275,6 +329,7 @@
       "description": "Chicken sautéed with bell peppers and onions, served with rice, beans, pico de gallo and sour cream.",
       "price": 22.09,
       "image": "/menu/fajitas.webp",
+      "imageAlt": "Chicken fajitas with peppers and onions, refried beans with cheese, Mexican rice, pico de gallo and sour cream",
       "featured": false,
       "popular": false,
       "available": true,
@@ -298,6 +353,7 @@
       "description": null,
       "price": 26.91,
       "image": "/menu/shrimp-alfredo.webp",
+      "imageAlt": "Shrimp alfredo linguine topped with parmesan and parsley in a takeout tin",
       "featured": true,
       "popular": false,
       "available": true
@@ -309,6 +365,7 @@
       "description": "Penne tossed in a creamy tomato sauce with chicken, mushrooms, spinach and sun-dried tomatoes, finished with parmesan.",
       "price": 24.22,
       "image": "/menu/penne-pasta.webp",
+      "imageAlt": "Penne in a creamy tomato sauce with chicken, mushrooms and spinach, topped with shaved parmesan",
       "featured": false,
       "popular": false,
       "available": true,
@@ -321,6 +378,7 @@
       "description": "A crispy tortilla bowl filled with lettuce, grilled steak, shredded cheese, pico de gallo, sliced avocado and sour cream.",
       "price": 18.38,
       "image": "/menu/fiesta-salad.webp",
+      "imageAlt": "Fiesta salad in a crispy tortilla bowl with grilled steak, avocado, shredded cheese and sour cream",
       "featured": false,
       "popular": false,
       "available": true,

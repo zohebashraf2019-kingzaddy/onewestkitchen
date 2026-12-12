@@ -68,7 +68,7 @@ export default function SignatureDishes() {
                   <div className="relative h-full w-full overflow-hidden rounded-full border-[10px] border-offwhite/10 shadow-[0_50px_80px_-20px_rgba(0,0,0,0.8)]">
                     <Image
                       src={d.image}
-                      alt={d.item.name}
+                      alt={d.item.imageAlt ?? d.item.name}
                       fill
                       sizes="(max-width: 768px) 90vw, 40vw"
                       className="object-cover transition-transform duration-[1.2s] ease-out hover:scale-110"
