@@ -51,7 +51,7 @@ export default function PromiseBand() {
 
         <div className="relative mx-auto w-full max-w-md lg:col-span-5">
           <div className="rv-img relative aspect-[4/5] overflow-hidden rounded-[2rem] shadow-[0_60px_80px_-30px_rgba(0,0,0,0.7)]">
-            <Image src="/gallery/dining-nook.webp" alt="Seating inside One West Kitchen" fill sizes="(max-width: 1024px) 90vw, 35vw" className="object-cover" />
+            <Image src="/gallery/dining-seats.webp" alt="One West Kitchen dining area with black metal chairs and tables under the red staircase" fill sizes="(max-width: 1024px) 90vw, 35vw" className="object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
             <p className="absolute inset-x-6 bottom-6 display text-3xl">Seats waiting inside</p>
           </div>

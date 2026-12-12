@@ -36,7 +36,7 @@ export default function AboutPage() {
             <AutoVideo src="/videos/umami-bowl.mp4" poster="/videos/umami-bowl-poster.jpg" label="Umami bowl being plated" />
           </div>
           <div className="rv-img relative aspect-[9/16] overflow-hidden rounded-[2rem]">
-            <Image src="/gallery/dining-nook.webp" alt="The One West Kitchen dining area" fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
+            <Image src="/gallery/dining-tables.webp" alt="Dining tables by the front window at One West Kitchen" fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover" />
           </div>
         </Reveal>
       </section>

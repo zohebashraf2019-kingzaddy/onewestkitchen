@@ -26,10 +26,10 @@
     "src": "/menu/umami-bowl.webp",
     "w": 1414,
     "h": 1600,
-    "alt": "Chicken umami bowl with red and green peppers and onions around a dome of rice, topped with green onion and black sesame",
+    "alt": "Chicken umami bowl with carrots, peppers and onions around a dome of rice, topped with green onion and black sesame",
     "label": "Chicken Umami Bowl",
     "category": "bowls",
-    "caption": "Teriyaki chicken, peppers and onion over steamed rice, finished with green onion and sesame.",
+    "caption": "Teriyaki chicken, carrots, peppers and onion over steamed rice, finished with green onion and sesame.",
     "menuId": "umami-bowl"
   },
   {
@@ -65,7 +65,7 @@
     "src": "/menu/fiesta-salad.webp",
     "w": 1258,
     "h": 1600,
-    "alt": "Crispy tortilla bowl filled with grilled steak, avocado slices, shredded cheese, pico de gallo and sour cream",
+    "alt": "Fiesta salad in a crispy tortilla bowl with grilled steak, sour cream, sliced avocado, shredded cheese and pico de gallo",
     "label": "Fiesta Salad",
     "category": "plates",
     "caption": "A crispy tortilla bowl loaded with grilled steak, avocado, cheese, pico and sour cream.",
@@ -127,9 +127,9 @@
   },
   {
     "src": "/menu/smashed-fries.webp",
-    "w": 900,
-    "h": 900,
-    "alt": "Smashed fries loaded with melted cheese, chopped beef and grilled onions in a checkered basket",
+    "w": 940,
+    "h": 1020,
+    "alt": "Smashed fries loaded with chopped beef, cheese sauce and diced pickles in a checkered basket",
     "label": "Smashed Fries",
     "category": "plates",
     "caption": "Our famous loaded smash fries.",
@@ -224,9 +224,9 @@
   },
   {
     "src": "/menu/philly-cheesesteak.webp",
-    "w": 900,
-    "h": 900,
-    "alt": "Philly cheesesteak with grilled steak, melted cheese and bell peppers on a hoagie roll",
+    "w": 1200,
+    "h": 1600,
+    "alt": "Philly cheesesteak stacked with grilled steak, melted cheese, onions and red, yellow and green peppers on a toasted roll in a takeout tin",
     "label": "Philly Cheesesteak",
     "category": "sandos",
     "caption": "Grilled steak, pepper jack, onions and peppers.",
@@ -236,7 +236,7 @@
     "src": "/menu/reuben.webp",
     "w": 1200,
     "h": 1600,
-    "alt": "Reuben sandwich stacked with corned beef and melted cheese on toasted bread, beside seasoned fries",
+    "alt": "Reuben sandwich on grilled rye stacked with corned beef, sauerkraut and melted Swiss, cut in half beside fries",
     "label": "Reuben",
     "category": "sandos",
     "caption": "Stacked corned beef, sauerkraut and melted Swiss on grilled rye.",
@@ -246,7 +246,7 @@
     "src": "/gallery/umami-bowl-beef.webp",
     "w": 1312,
     "h": 1600,
-    "alt": "Beef umami bowl with red peppers, red onion and broccoli over rice, topped with green onion",
+    "alt": "Beef umami bowl with carrots, red peppers, red onion and broccoli over rice, topped with green onion and black sesame",
     "label": "Beef Umami Bowl",
     "category": "bowls",
     "caption": "Same bowl, beef style.",
@@ -282,6 +282,24 @@
     "size": "tall"
   },
   {
+    "src": "/gallery/dining-seats.webp",
+    "alt": "One West Kitchen dining area with black metal chairs and tables, a slatted wood wall and the red staircase",
+    "label": "Seats waiting inside",
+    "category": "place",
+    "caption": "Grab a table under the red staircase.",
+    "w": 1200,
+    "h": 1600
+  },
+  {
+    "src": "/gallery/dining-tables.webp",
+    "alt": "Dining tables by the front window at One West Kitchen, with holiday greenery on the staircase",
+    "label": "Window seats",
+    "category": "place",
+    "caption": "Tables by the window, decked out for the holidays.",
+    "w": 1200,
+    "h": 1600
+  },
+  {
     "src": "/menu/blackened-chicken.webp",
     "w": 1200,
     "h": 1600,
@@ -305,9 +323,9 @@
   },
   {
     "src": "/menu/shrimp-alfredo.webp",
-    "w": 900,
-    "h": 900,
-    "alt": "Shrimp alfredo linguine topped with parmesan and parsley in a takeout tin",
+    "w": 720,
+    "h": 680,
+    "alt": "Shrimp alfredo linguine with parsley in a takeout tin",
     "label": "Shrimp Alfredo",
     "category": "pasta",
     "caption": "Creamy alfredo linguine with tender shrimp.",
@@ -435,25 +453,5 @@
     "category": "place",
     "caption": "Slatted wood and warm light.",
     "size": "wide"
-  },
-  {
-    "src": "/menu/fried-calamari.webp",
-    "w": 900,
-    "h": 900,
-    "alt": "Fried calamari with a lemon wedge",
-    "label": "Fried Calamari",
-    "category": "plates",
-    "caption": "Golden rings with a squeeze of lemon.",
-    "menuId": "fried-calamari"
-  },
-  {
-    "src": "/menu/wings-traditional.webp",
-    "w": 900,
-    "h": 900,
-    "alt": "Oven-baked wings with carrots and celery",
-    "label": "Wings",
-    "category": "plates",
-    "caption": "Oven-baked wings, sauced your way.",
-    "menuId": "wings-traditional"
   }
 ]

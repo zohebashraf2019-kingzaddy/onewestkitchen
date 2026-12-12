@@ -50,17 +50,11 @@
     ],
     "accent": "#741F1F",
     "visual": {
-      "type": "burger",
-      "layers": [
-        "/hero/burger-top-bun.webp",
-        "/hero/burger-onions.webp",
-        "/hero/burger-bacon.webp",
-        "/hero/burger-patty.webp",
-        "/hero/burger-base.webp"
-      ],
-      "width": 640,
-      "height": 937,
-      "alt": "Bacon cheeseburger layers floating apart: sesame bun, red onion, bacon, beef patty, lettuce and bottom bun"
+      "type": "cutout",
+      "src": "/hero/burger-real.webp",
+      "width": 719,
+      "height": 692,
+      "alt": "One West Kitchen bacon cheeseburger with a beef patty, bacon, melted American cheese, tomato, red onion, pickles and lettuce on a brioche bun"
     },
     "ingredients": [
       "sesame",
@@ -90,11 +84,11 @@
     ],
     "accent": "#E99526",
     "visual": {
-      "type": "masked",
-      "src": "/menu/philly-cheesesteak.webp",
-      "width": 852,
-      "height": 852,
-      "alt": "One West Kitchen Philly cheesesteak with grilled steak, melted cheese and bell peppers on a hoagie roll"
+      "type": "cutout",
+      "src": "/hero/philly-real.webp",
+      "width": 1200,
+      "height": 891,
+      "alt": "One West Kitchen Philly cheesesteak with grilled steak, melted cheese, onions and bell peppers on a toasted roll in a takeout tin"
     },
     "ingredients": [
       "pepper",
@@ -107,15 +101,15 @@
     "steam": true
   },
   {
-    "id": "alfredo",
+    "id": "penne",
     "kicker": "04 — Creamy & comforting",
-    "word": "ALFREDO",
-    "dish": "Shrimp Alfredo",
+    "word": "PENNE",
+    "dish": "Penne Pasta",
     "headline": [
       "COMFORT IN",
       "EVERY BITE."
     ],
-    "description": "Creamy alfredo linguine with tender shrimp, finished with parmesan and parsley.",
+    "description": "Penne in a creamy tomato sauce with chicken, mushrooms, spinach and sun-dried tomatoes, finished with parmesan.",
     "colors": [
       "#FFF4C2",
       "#a7a36a",
@@ -124,11 +118,11 @@
     "accent": "#741F1F",
     "dark": false,
     "visual": {
-      "type": "masked",
-      "src": "/menu/shrimp-alfredo.webp",
-      "width": 852,
-      "height": 852,
-      "alt": "One West Kitchen shrimp alfredo linguine finished with parmesan and parsley"
+      "type": "cutout",
+      "src": "/hero/penne-real.webp",
+      "width": 1407,
+      "height": 1252,
+      "alt": "One West Kitchen penne in a creamy tomato sauce with chicken, mushrooms and spinach, topped with shaved parmesan"
     },
     "ingredients": [
       "parsley",
@@ -150,7 +144,7 @@
       "NOT YOUR",
       "AVERAGE FRIES."
     ],
-    "description": "Our famous smash fries loaded with chopped beef, applewood bacon, sautéed onions and melted cheese.",
+    "description": "Our famous smash fries, loaded with chopped beef, bacon and sautéed onions, smothered in sauce and topped with pickles.",
     "colors": [
       "#741F1F",
       "#3b1111",
@@ -158,11 +152,11 @@
     ],
     "accent": "#F5C451",
     "visual": {
-      "type": "masked",
-      "src": "/menu/smashed-fries.webp",
-      "width": 852,
-      "height": 852,
-      "alt": "One West Kitchen smashed fries loaded with melted cheese, chopped beef, bacon and onions in a checkered basket"
+      "type": "cutout",
+      "src": "/hero/fries-real.webp",
+      "width": 1200,
+      "height": 1235,
+      "alt": "One West Kitchen smashed fries loaded with chopped beef, cheese sauce and diced pickles in a checkered basket"
     },
     "ingredients": [
       "fry",
