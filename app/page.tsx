@@ -11,6 +11,7 @@ import FinalCTA from "@/components/FinalCTA";
 import SectionHeading from "@/components/SectionHeading";
 import Reveal from "@/components/Reveal";
 import PromiseBand from "@/components/Promise";
+import LargeOrderForm from "@/components/LargeOrderForm";
 
 export const revalidate = 21600;
 
@@ -36,6 +37,7 @@ export default function HomePage() {
       <ChefStory />
       <FoodGallery limit={7} moreHref="/gallery" />
       <Reviews />
+      <LargeOrderForm />
       <LocationHours />
       <FinalCTA />
     </>

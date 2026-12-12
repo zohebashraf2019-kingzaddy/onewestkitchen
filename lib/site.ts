@@ -7,5 +7,6 @@ export const navLinks = [
   { href: "/about", label: "Our Story" },
   { href: "/gallery", label: "Gallery" },
   { href: "/#reviews", label: "Reviews" },
+  { href: "/contact#large-orders", label: "Large Orders" },
   { href: "/contact", label: "Visit Us" },
 ];

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import LocationHours from "@/components/LocationHours";
 import PageHero from "@/components/PageHero";
+import LargeOrderForm from "@/components/LargeOrderForm";
 import { restaurant } from "@/lib/data";
 
 export const metadata: Metadata = {
@@ -14,6 +15,7 @@ export default function ContactPage() {
     <>
       <PageHero eyebrow="Visit Us" title="Downtown" accent="Reno, NV." image="/gallery/storefront-night.webp" />
       <LocationHours />
+      <LargeOrderForm />
       <section className="container-x pb-28 text-center">
         <p className="text-offwhite/70">
           Questions? Email{" "}
